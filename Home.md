@@ -61,7 +61,7 @@ You can find Gradle tasks and available options of these scripts in `scripts.gra
 
 # Security
 
-See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more information.
+See [CONTRIBUTING](https://github.com/amzn/nimbus-jose-jwt_aws-kms-extension/blob/main/CONTRIBUTING.md) for more information.
 
 # License
 
