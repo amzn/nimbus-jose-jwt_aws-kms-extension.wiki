@@ -1,3 +1,5 @@
+<meta name="google-site-verification" content="LHv0Tzm_Ci7l4_aWCx7IxP_5LafpSiVPe3WEcgLhzV4" />
+
 # nimbus-jose-jwt_aws-kms-extension
 
 This library package is an **extension of [nimbus-jose-jwt](https://connect2id.com/products/nimbus-jose-jwt)** library.
